@@ -1,33 +1,12 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.png">
-  <img src="banner-light.png" alt="nginx — building axiom, link-in-bio pages" width="100%">
-</picture>
+<h1 align="center">Hi, I'm nginx</h1>
 
 <p align="center">
-  <a href="https://axiom-web.fun"><b>axiom-web.fun</b></a> &nbsp;·&nbsp;
-  <a href="https://axiom-web.fun/@kekw">my page</a> &nbsp;·&nbsp;
-  <a href="https://t.me/axiomweb">project channel</a> &nbsp;·&nbsp;
-  <a href="https://t.me/opnginx">telegram @opnginx</a> &nbsp;·&nbsp;
-  <a href="#на-русском">на русском</a>
+  <a href="https://kekw.fun"><b>kekw.fun</b></a> &nbsp;·&nbsp;
+  <a href="https://t.me/opnginx">Telegram @opnginx</a> &nbsp;·&nbsp;
+  <a href="#на-русском">На русском</a>
 </p>
 
-## Hi, I'm nginx
-
-A vibe coder who designs in Figma and ships the result. I come up with interfaces and build them end to end — layout, frontend, backend, server and deploy. Right now I'm building my own product, **axiom**, solo, and making small tools for macOS on the side.
-
-## axiom
-
-<a href="https://axiom-web.fun"><img src="axiom.png" width="100%" alt="axiom — link-in-bio pages. Nuxt 4, Vue 3, TypeScript, SQLite. One link — everything you do. 16 editor sections, 4 page layouts, stats without cookies. Invite-only beta at axiom-web.fun."></a>
-
-A link-in-bio service. One link in your profile, and behind it everything you do — socials, music, video, work and contacts — styled your way instead of from a template.
-
-- **Editor** — four layouts, backgrounds, fonts, music player, video, gallery; works on desktop and phone
-- **Effects** — page entrance, custom cursors, cursor trail, click sounds
-- **Stats** — views, clicks and sources, with no cookies and no visitor tracking
-- **QR posters** of your page for stories and print
-- **Telegram bot** — sign-in alerts, weekly stats, support
-
-Access is **invite-only** for now — invites and news in [t.me/axiomweb](https://t.me/axiomweb).
+I design interfaces in Figma and build web apps and small utilities for macOS. My Mac apps live in the menu bar and help with everyday things like scrolling, taking screenshots and controlling music.
 
 ## SmoothScroll
 
@@ -69,6 +48,8 @@ A menu bar app for macOS 27: whatever is playing shows up as an island at the to
 
 Source, build steps and how it works — [nginx1337/Islet](https://github.com/nginx1337/Islet).
 
+I also built Axiom, a service for creating personal link pages. Development is on hold.
+
 ## Stack
 
 <img src="stack.png" width="100%" alt="Stack: Figma, Nuxt 4, Vue 3, TypeScript, Swift, SQLite, nginx, Linux.">
@@ -84,19 +65,7 @@ Source, build steps and how it works — [nginx1337/Islet](https://github.com/ng
 
 ### Про меня
 
-Я nginx. Вайбкодер, работаю в Figma. Придумываю интерфейсы и собираю их от начала до конца — макет, фронтенд, бэкенд, сервер и выкладка. Сейчас в одиночку делаю свой сервис **axiom**, а в свободное время — небольшие утилиты для macOS.
-
-### axiom
-
-Сервис страниц «ссылка в био». Одна ссылка в профиле, а за ней всё, что ты делаешь: соцсети, музыка, видео, работы и контакты — в оформлении под себя, а не по шаблону.
-
-- **Редактор** — четыре шаблона, фон, шрифты, плеер, видео, галерея; работает и на компьютере, и на телефоне
-- **Эффекты** — появление страницы, свои курсоры, след за курсором, звук нажатия
-- **Статистика** — просмотры, клики и источники без cookie и без слежки за посетителями
-- **Постеры** с QR-кодом страницы для сторис и печати
-- **Telegram-бот** — оповещения о входе, сводка за неделю, поддержка
-
-Доступ пока **по приглашениям** — приглашения и новости в [t.me/axiomweb](https://t.me/axiomweb).
+Я nginx. Проектирую интерфейсы в Figma, делаю веб-приложения и небольшие утилиты для macOS. Мои приложения живут в строке меню и помогают с повседневными задачами — от плавной прокрутки до работы со скриншотами и управления музыкой.
 
 ### SmoothScroll
 
@@ -132,6 +101,8 @@ Source, build steps and how it works — [nginx1337/Islet](https://github.com/ng
 
 Код, сборка и устройство — [nginx1337/Islet](https://github.com/nginx1337/Islet).
 
-**Связь** — Telegram [@opnginx](https://t.me/opnginx)
+Ещё я сделал Axiom — сервис для создания личных страниц со ссылками. Сейчас разработка на паузе.
+
+[kekw.fun](https://kekw.fun) · Telegram [@opnginx](https://t.me/opnginx)
 
 </details>
